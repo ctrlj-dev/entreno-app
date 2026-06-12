@@ -1,0 +1,18 @@
+{
+  "name": "Entreno en Casa",
+  "short_name": "Entreno",
+  "description": "Plan de entrenamiento 3×semana con mancuernas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#2D5016",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
